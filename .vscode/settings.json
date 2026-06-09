@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "C:/hadoop/share/hadoop/common/hadoop-common-3.3.6.jar",
+        "C:/hadoop/share/hadoop/common/lib/*.jar",
+        "C:/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-core-3.3.6.jar"
+    ],
+    "java.compile.nullAnalysis.mode": "automatic"
+}
